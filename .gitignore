@@ -1,0 +1,22 @@
+# Ignore build outputs and binaries
+x64/
+*.pdb
+*.obj
+*.exe
+*.dll
+*.lib
+*.log
+*.pch
+*.ipch
+*.user
+*.suo
+*.vcxproj.user
+*.VC.db
+*.opendb
+*.cache
+*.ilk
+*.idb
+*.aps
+*.ncb
+*.res
+*.tlog

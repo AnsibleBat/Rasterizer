@@ -1,0 +1,476 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Header Files\ClassFolderHeader">
+      <UniqueIdentifier>{9d905979-7a07-4ab9-bb86-813bfb28ad71}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\ClassFolderSource">
+      <UniqueIdentifier>{0ee8bfb3-8d38-46c8-b955-d9cc7dbb485b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\ClassFolderHeader\BufferForBufferHelper">
+      <UniqueIdentifier>{577938f9-4501-46c4-b7d3-b292c8f33420}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\ClassFolderSource\BufferForBufferHelper">
+      <UniqueIdentifier>{6cb922e4-4d1f-43d5-879e-3cdecec2e5eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\ClassFolderHeader\BufferForBufferHelper\Vertexas">
+      <UniqueIdentifier>{29d5dd35-904e-446b-9f1c-767c068b7a90}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\ClassFolderSource\BufferForBufferHelper\Vertexas">
+      <UniqueIdentifier>{819aa874-716d-481f-9777-76b4750b985d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\ClassFolderSource\layout">
+      <UniqueIdentifier>{85131980-2ee5-46b5-9e27-37bdf6d2b88c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\ClassFolderHeader\Layout">
+      <UniqueIdentifier>{5dd94f67-01f1-461a-93a0-14b26a835183}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\ClassFolderSource\Texture">
+      <UniqueIdentifier>{d1625101-92ad-4903-aeaf-c4078954945d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\ClassFolderHeader\Texture">
+      <UniqueIdentifier>{9b6743bd-b308-4bbc-a7a3-3354e091230b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\ClassFolderSource\D3d11Helper">
+      <UniqueIdentifier>{510c54ef-7b6a-44de-b95c-db0dd94d3c07}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\ClassFolderHeader\D3D11Helper">
+      <UniqueIdentifier>{58a20631-8818-4370-ae54-7f5acb22379c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\ClassFolderSource\Texture\visualisation">
+      <UniqueIdentifier>{03f166d2-e0e8-4c7d-a7aa-b5bb3842a1bf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\ClassFolderHeader\Texture\visalisation">
+      <UniqueIdentifier>{509ea8b3-0863-4de8-9c9a-faed7361aa70}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\RENDER">
+      <UniqueIdentifier>{50d9db22-93cc-4205-9b66-fbf62bc2c65a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\RENDER">
+      <UniqueIdentifier>{93390d58-c914-4978-a5d5-a66b35976c42}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\ClassFolderSource\layout\tree">
+      <UniqueIdentifier>{88f367b7-8df1-4ca9-9ce5-200a84bef7ce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\ClassFolderHeader\Layout\tree">
+      <UniqueIdentifier>{c4a99123-8d81-4d12-8841-909e586077c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\RENDER\unbindrender">
+      <UniqueIdentifier>{eb758c6f-73f2-496e-85ae-497767b5766c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\RENDER\unbindrender">
+      <UniqueIdentifier>{f6c35a6b-e1ff-4370-a6de-b1bcd291cc9f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="hlsl">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="hlsl\partileSystem">
+      <UniqueIdentifier>{e08038cd-1813-43bc-9407-ee1021dc09f9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="hlsl\shadowMapping and deferendRendering">
+      <UniqueIdentifier>{196962a7-eb5b-4b85-9471-99d5287b1684}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="hlsl\TessellationShader">
+      <UniqueIdentifier>{29e6a794-dbf5-487e-b171-c58a41f543d3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="hlsl\cubeMappingShader">
+      <UniqueIdentifier>{1e3def62-75ef-471e-886e-28cb69049bcb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DoNeedBeChanged %28WindowsHelperFiles%29 and imgui">
+      <UniqueIdentifier>{d7d16ff7-b3f8-47cb-ab12-1d4ad60e084e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imguiFolder">
+      <UniqueIdentifier>{a1d4b852-6fc6-432b-9786-591df96a5bea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imGuizmoFolder">
+      <UniqueIdentifier>{9bc38f14-ea13-4bc6-8c4a-924acb6aca80}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="hlsl\shadowMapping and deferendRendering\shadowMapping">
+      <UniqueIdentifier>{bbeb7338-37b3-4e09-a1b9-546d4a8bb0b7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="hlsl\shadowMapping and deferendRendering\deferendRendering">
+      <UniqueIdentifier>{ccd3ecd0-8d3b-4338-bddc-483a32f0b207}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ConstantBufferD3D11.cpp">
+      <Filter>Source Files\ClassFolderSource\BufferForBufferHelper</Filter>
+    </ClCompile>
+    <ClCompile Include="cameraSetting.cpp">
+      <Filter>Source Files\ClassFolderSource\BufferForBufferHelper</Filter>
+    </ClCompile>
+    <ClCompile Include="DepthBufferD3D11.cpp">
+      <Filter>Source Files\ClassFolderSource\D3d11Helper</Filter>
+    </ClCompile>
+    <ClCompile Include="D3D11Helper.cpp">
+      <Filter>Source Files\ClassFolderSource\D3d11Helper</Filter>
+    </ClCompile>
+    <ClCompile Include="StructuredBufferD3D11.cpp">
+      <Filter>Source Files\ClassFolderSource\D3d11Helper</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowHelper.cpp">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="IndexBufferD3D11.cpp">
+      <Filter>Source Files\ClassFolderSource\BufferForBufferHelper\Vertexas</Filter>
+    </ClCompile>
+    <ClCompile Include="InputLayoutD3D11.cpp">
+      <Filter>Source Files\ClassFolderSource\layout</Filter>
+    </ClCompile>
+    <ClCompile Include="TextureHelper.cpp">
+      <Filter>Source Files\ClassFolderSource\Texture</Filter>
+    </ClCompile>
+    <ClCompile Include="ShaderD3D11.cpp">
+      <Filter>Source Files\ClassFolderSource\layout</Filter>
+    </ClCompile>
+    <ClCompile Include="CameraD3D11.cpp">
+      <Filter>Source Files\ClassFolderSource\BufferForBufferHelper</Filter>
+    </ClCompile>
+    <ClCompile Include="SamplerD3D11.cpp">
+      <Filter>Source Files\ClassFolderSource\Texture</Filter>
+    </ClCompile>
+    <ClCompile Include="SubMeshD3D11.cpp">
+      <Filter>Source Files\ClassFolderSource\BufferForBufferHelper\Vertexas</Filter>
+    </ClCompile>
+    <ClCompile Include="ShaderResourceTextureD3D11.cpp">
+      <Filter>Source Files\ClassFolderSource\Texture</Filter>
+    </ClCompile>
+    <ClCompile Include="MeshD3D11.cpp">
+      <Filter>Source Files\ClassFolderSource\BufferForBufferHelper\Vertexas</Filter>
+    </ClCompile>
+    <ClCompile Include="RenderTargetD3D11.cpp">
+      <Filter>Source Files\ClassFolderSource\Texture</Filter>
+    </ClCompile>
+    <ClCompile Include="VertexBufferD3D11.cpp">
+      <Filter>Source Files\ClassFolderSource\BufferForBufferHelper\Vertexas</Filter>
+    </ClCompile>
+    <ClCompile Include="TextureSrvRtv.cpp">
+      <Filter>Source Files\ClassFolderSource\Texture\visualisation</Filter>
+    </ClCompile>
+    <ClCompile Include="PipelineHelper.cpp">
+      <Filter>Source Files\ClassFolderSource\layout</Filter>
+    </ClCompile>
+    <ClCompile Include="ParticleSystemOjekt.cpp">
+      <Filter>Source Files\ClassFolderSource\Texture\visualisation</Filter>
+    </ClCompile>
+    <ClCompile Include="TextureSrvRtv.h">
+      <Filter>Header Files\ClassFolderHeader\Texture\visalisation</Filter>
+    </ClCompile>
+    <ClCompile Include="SpotLightCollectionD3D11.cpp">
+      <Filter>Source Files\ClassFolderSource\Texture\visualisation</Filter>
+    </ClCompile>
+    <ClCompile Include="ShadowMapping.cpp">
+      <Filter>Source Files\ClassFolderSource\Texture\visualisation</Filter>
+    </ClCompile>
+    <ClCompile Include="particleSystem.cpp">
+      <Filter>Source Files\ClassFolderSource\Texture\visualisation</Filter>
+    </ClCompile>
+    <ClCompile Include="CubeMapping.cpp">
+      <Filter>Source Files\ClassFolderSource\Texture\visualisation</Filter>
+    </ClCompile>
+    <ClCompile Include="CreatingTessellation.cpp">
+      <Filter>Source Files\ClassFolderSource\layout</Filter>
+    </ClCompile>
+    <ClCompile Include="RenderDeferendRendering.h">
+      <Filter>Header Files\RENDER</Filter>
+    </ClCompile>
+    <ClCompile Include="RenderCubeMapping.cpp">
+      <Filter>Source Files\RENDER</Filter>
+    </ClCompile>
+    <ClCompile Include="RenderForDeferendRenderingcpp.cpp">
+      <Filter>Source Files\RENDER</Filter>
+    </ClCompile>
+    <ClCompile Include="renderParticleSystem.cpp">
+      <Filter>Source Files\RENDER</Filter>
+    </ClCompile>
+    <ClCompile Include="renderShadowMapping.cpp">
+      <Filter>Source Files\RENDER</Filter>
+    </ClCompile>
+    <ClCompile Include="RenderTessellation.cpp">
+      <Filter>Source Files\RENDER</Filter>
+    </ClCompile>
+    <ClCompile Include="QuadTree.cpp">
+      <Filter>Source Files\ClassFolderSource\layout\tree</Filter>
+    </ClCompile>
+    <ClCompile Include="frustumCulling.cpp">
+      <Filter>Source Files\ClassFolderSource\layout\tree</Filter>
+    </ClCompile>
+    <ClCompile Include="test.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="unbindShadowFunction.cpp">
+      <Filter>Source Files\RENDER\unbindrender</Filter>
+    </ClCompile>
+    <ClCompile Include="objObject.cpp">
+      <Filter>Source Files\ClassFolderSource\Texture\visualisation</Filter>
+    </ClCompile>
+    <ClCompile Include="visualization.cpp">
+      <Filter>Source Files\ClassFolderSource\Texture\visualisation</Filter>
+    </ClCompile>
+    <ClCompile Include="Box.h">
+      <Filter>Header Files\ClassFolderHeader\Layout\tree</Filter>
+    </ClCompile>
+    <ClCompile Include="Box.cpp">
+      <Filter>Source Files\ClassFolderSource\layout\tree</Filter>
+    </ClCompile>
+    <ClCompile Include="constantBuffer.cpp">
+      <Filter>Source Files\ClassFolderSource\BufferForBufferHelper</Filter>
+    </ClCompile>
+    <ClCompile Include="RenderLightCalulation.cpp">
+      <Filter>Source Files\RENDER</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui.cpp">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imguiFolder</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui_demo.cpp">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imguiFolder</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui_draw.cpp">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imguiFolder</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui_tables.cpp">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imguiFolder</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui_widgets.cpp">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imguiFolder</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui_impl_dx11.cpp">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imguiFolder</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui_impl_win32.cpp">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imguiFolder</Filter>
+    </ClCompile>
+    <ClCompile Include="GraphEditor.cpp">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imGuizmoFolder</Filter>
+    </ClCompile>
+    <ClCompile Include="ImCurveEdit.cpp">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imGuizmoFolder</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGradient.cpp">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imGuizmoFolder</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGuizmo.cpp">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imGuizmoFolder</Filter>
+    </ClCompile>
+    <ClCompile Include="ImSequencer.cpp">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imGuizmoFolder</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="ParticleSystemVertax.hlsl">
+      <Filter>hlsl\partileSystem</Filter>
+    </FxCompile>
+    <FxCompile Include="ParticleSystemConstant.hlsl">
+      <Filter>hlsl\partileSystem</Filter>
+    </FxCompile>
+    <FxCompile Include="ParticleSystemGeometryShader.hlsl">
+      <Filter>hlsl\partileSystem</Filter>
+    </FxCompile>
+    <FxCompile Include="particleSystemPixelShader.hlsl">
+      <Filter>hlsl\partileSystem</Filter>
+    </FxCompile>
+    <FxCompile Include="CubeMappingPixelShader.hlsl">
+      <Filter>hlsl\cubeMappingShader</Filter>
+    </FxCompile>
+    <FxCompile Include="ComputeShader.hlsl">
+      <Filter>hlsl</Filter>
+    </FxCompile>
+    <FxCompile Include="TessellationPixelShader.hlsl">
+      <Filter>hlsl\TessellationShader</Filter>
+    </FxCompile>
+    <FxCompile Include="TessellationVertexShader.hlsl">
+      <Filter>hlsl\TessellationShader</Filter>
+    </FxCompile>
+    <FxCompile Include="TessellationHullShader.hlsl">
+      <Filter>hlsl\TessellationShader</Filter>
+    </FxCompile>
+    <FxCompile Include="TessellationDomainShader.hlsl">
+      <Filter>hlsl\TessellationShader</Filter>
+    </FxCompile>
+    <FxCompile Include="lightingCalulationForCubePixel.hlsl">
+      <Filter>hlsl\cubeMappingShader</Filter>
+    </FxCompile>
+    <FxCompile Include="CubeMappingVertexShader.hlsl">
+      <Filter>hlsl\cubeMappingShader</Filter>
+    </FxCompile>
+    <FxCompile Include="mirrorCubeMappingVertex.hlsl">
+      <Filter>hlsl\cubeMappingShader</Filter>
+    </FxCompile>
+    <FxCompile Include="ComputeDeferredRendering.hlsl">
+      <Filter>hlsl\shadowMapping and deferendRendering\deferendRendering</Filter>
+    </FxCompile>
+    <FxCompile Include="PixelShader.hlsl">
+      <Filter>hlsl\shadowMapping and deferendRendering\deferendRendering</Filter>
+    </FxCompile>
+    <FxCompile Include="VertexShader.hlsl">
+      <Filter>hlsl\shadowMapping and deferendRendering\deferendRendering</Filter>
+    </FxCompile>
+    <FxCompile Include="shadowPixel.hlsl">
+      <Filter>hlsl\shadowMapping and deferendRendering\shadowMapping</Filter>
+    </FxCompile>
+    <FxCompile Include="shadowVertex.hlsl">
+      <Filter>hlsl\shadowMapping and deferendRendering\shadowMapping</Filter>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ConstantBufferD3D11.h">
+      <Filter>Header Files\ClassFolderHeader\BufferForBufferHelper</Filter>
+    </ClInclude>
+    <ClInclude Include="DepthBufferD3D11.h">
+      <Filter>Header Files\ClassFolderHeader\D3D11Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="StructuredBufferD3D11.h">
+      <Filter>Header Files\ClassFolderHeader\D3D11Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="cameraSetting.h">
+      <Filter>Header Files\ClassFolderHeader\BufferForBufferHelper</Filter>
+    </ClInclude>
+    <ClInclude Include="D3D11Helper.h">
+      <Filter>Header Files\ClassFolderHeader\D3D11Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="WindowHelper.h">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="IndexBufferD3D11.h">
+      <Filter>Header Files\ClassFolderHeader\BufferForBufferHelper\Vertexas</Filter>
+    </ClInclude>
+    <ClInclude Include="VertexBufferD3D11.h">
+      <Filter>Header Files\ClassFolderHeader\BufferForBufferHelper\Vertexas</Filter>
+    </ClInclude>
+    <ClInclude Include="InputLayoutD3D11.h">
+      <Filter>Header Files\ClassFolderHeader\Layout</Filter>
+    </ClInclude>
+    <ClInclude Include="PipelineHelper.h">
+      <Filter>Header Files\ClassFolderHeader\Layout</Filter>
+    </ClInclude>
+    <ClInclude Include="TextureHelper.h">
+      <Filter>Header Files\ClassFolderHeader\Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="ShaderD3D11.h">
+      <Filter>Header Files\ClassFolderHeader\Layout</Filter>
+    </ClInclude>
+    <ClInclude Include="CameraD3D11.h">
+      <Filter>Header Files\ClassFolderHeader\BufferForBufferHelper</Filter>
+    </ClInclude>
+    <ClInclude Include="SamplerD3D11.h">
+      <Filter>Header Files\ClassFolderHeader\Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="SubMeshD3D11.h">
+      <Filter>Header Files\ClassFolderHeader\BufferForBufferHelper\Vertexas</Filter>
+    </ClInclude>
+    <ClInclude Include="MeshD3D11.h">
+      <Filter>Header Files\ClassFolderHeader\BufferForBufferHelper\Vertexas</Filter>
+    </ClInclude>
+    <ClInclude Include="ShaderResourceTextureD3D11.h">
+      <Filter>Header Files\ClassFolderHeader\Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="RenderTargetD3D11.h">
+      <Filter>Header Files\ClassFolderHeader\Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="ParticleSystemObjekt.h">
+      <Filter>Header Files\ClassFolderHeader\Texture\visalisation</Filter>
+    </ClInclude>
+    <ClInclude Include="SpotLightCollectionD3D11.h">
+      <Filter>Header Files\ClassFolderHeader\Texture\visalisation</Filter>
+    </ClInclude>
+    <ClInclude Include="ShadowMapping.h">
+      <Filter>Header Files\ClassFolderHeader\Texture\visalisation</Filter>
+    </ClInclude>
+    <ClInclude Include="particleSystem.h">
+      <Filter>Header Files\ClassFolderHeader\Texture\visalisation</Filter>
+    </ClInclude>
+    <ClInclude Include="CubeMapping.h">
+      <Filter>Header Files\ClassFolderHeader\Texture\visalisation</Filter>
+    </ClInclude>
+    <ClInclude Include="CreatingTessellation.h">
+      <Filter>Header Files\ClassFolderHeader\Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="RenderCubeMapping.h">
+      <Filter>Header Files\RENDER</Filter>
+    </ClInclude>
+    <ClInclude Include="renderParticleSystem.h">
+      <Filter>Header Files\RENDER</Filter>
+    </ClInclude>
+    <ClInclude Include="renderShadowMapping.h">
+      <Filter>Header Files\RENDER</Filter>
+    </ClInclude>
+    <ClInclude Include="RenderTessellation.h">
+      <Filter>Header Files\RENDER</Filter>
+    </ClInclude>
+    <ClInclude Include="frustumCulling.h">
+      <Filter>Header Files\ClassFolderHeader\Layout\tree</Filter>
+    </ClInclude>
+    <ClInclude Include="QuadtreeClass.h">
+      <Filter>Header Files\ClassFolderHeader\Layout\tree</Filter>
+    </ClInclude>
+    <ClInclude Include="unbindFunction.h">
+      <Filter>Header Files\RENDER\unbindrender</Filter>
+    </ClInclude>
+    <ClInclude Include="objObject.h">
+      <Filter>Header Files\ClassFolderHeader\Texture\visalisation</Filter>
+    </ClInclude>
+    <ClInclude Include="visualization.h">
+      <Filter>Header Files\ClassFolderHeader\Texture\visalisation</Filter>
+    </ClInclude>
+    <ClInclude Include="OBJ_Loader.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="constantBuffer.h">
+      <Filter>Header Files\ClassFolderHeader\BufferForBufferHelper</Filter>
+    </ClInclude>
+    <ClInclude Include="RenderlightCalulation.h">
+      <Filter>Header Files\RENDER</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui.h">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imguiFolder</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui_internal.h">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imguiFolder</Filter>
+    </ClInclude>
+    <ClInclude Include="imstb_rectpack.h">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imguiFolder</Filter>
+    </ClInclude>
+    <ClInclude Include="imstb_textedit.h">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imguiFolder</Filter>
+    </ClInclude>
+    <ClInclude Include="imstb_truetype.h">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imguiFolder</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui_impl_dx11.h">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imguiFolder</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui_impl_win32.h">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imguiFolder</Filter>
+    </ClInclude>
+    <ClInclude Include="GraphEditor.h">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imGuizmoFolder</Filter>
+    </ClInclude>
+    <ClInclude Include="ImCurveEdit.h">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imGuizmoFolder</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGradient.h">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imGuizmoFolder</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGuizmo.h">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imGuizmoFolder</Filter>
+    </ClInclude>
+    <ClInclude Include="ImSequencer.h">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imGuizmoFolder</Filter>
+    </ClInclude>
+    <ClInclude Include="ImZoomSlider.h">
+      <Filter>DoNeedBeChanged %28WindowsHelperFiles%29 and imgui\imGuizmoFolder</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
